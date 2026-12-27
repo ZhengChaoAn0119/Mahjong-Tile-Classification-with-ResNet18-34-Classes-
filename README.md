@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This project has moved to [Mahjong YOLO Recognition](https://github.com/ZhengChaoAn0119/Mahjong_yolo_recognition).** This repository is the first single-tile classifier and is no longer updated. The new one has the current app, models, dataset and training code.<br><br>
+> **本專案已移至 [Mahjong YOLO Recognition](https://github.com/ZhengChaoAn0119/Mahjong_yolo_recognition)。** 這裡是最早的單張牌分類器，不再更新；最新的 App、模型、資料集與訓練程式都在新的 repo。
+
 # Mahjong Tile Classification with ResNet18 (34 Classes)
 
 ## 📌 Overview
